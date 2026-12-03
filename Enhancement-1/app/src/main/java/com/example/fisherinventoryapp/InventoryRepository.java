@@ -1,0 +1,59 @@
+package com.example.fisherinventoryapp;
+
+import android.content.Context;
+import android.database.Cursor;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class InventoryRepository implements InventoryDataSource {
+
+    private final DatabaseHelper databaseHelper;
+
+    public InventoryRepository(Context context) {
+        databaseHelper = new DatabaseHelper(context);
+    }
+
+    // Retrieve all inventory items
+    public List<InventoryItem> getAllItems() {
+        List<InventoryItem> items = new ArrayList<>();
+
+        try (Cursor cursor = databaseHelper.getAllInventoryItems()) {
+
+            while (cursor.moveToNext()) {
+                int id = cursor.getInt(
+                        cursor.getColumnIndexOrThrow("id")
+                );
+
+                String name = cursor.getString(
+                        cursor.getColumnIndexOrThrow("item_name")
+                );
+
+                int quantity = cursor.getInt(
+                        cursor.getColumnIndexOrThrow("quantity")
+                );
+
+                items.add(new InventoryItem(id, name, quantity));
+            }
+        }
+
+        return items;
+    }
+
+    // Add a new inventory item
+    public boolean addItem(String name, int quantity) {
+        return databaseHelper.addInventoryItem(name, quantity);
+    }
+
+    // Update an item's quantity
+    public boolean updateQuantity(int itemId, int quantity) {
+        return databaseHelper.updateInventoryQuantity(
+                itemId, quantity
+        );
+    }
+
+    // Delete an inventory item
+    public boolean deleteItem(int itemId) {
+        return databaseHelper.deleteInventoryItem(itemId);
+    }
+}

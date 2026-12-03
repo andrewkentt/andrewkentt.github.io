@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">FisherInventoryApp</string>
+
+    <!-- Login Screen -->
+    <string name="inventory_manager">Inventory Manager</string>
+    <string name="login_subtitle">Log in to manage your inventory</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="log_in">Log In</string>
+    <string name="create_account">Create Account</string>
+
+    <!-- Inventory Screen -->
+    <string name="inventory">Inventory</string>
+    <string name="current_stock">Current Stock</string>
+    <string name="item">Item</string>
+    <string name="quantity">Qty</string>
+    <string name="actions">Actions</string>
+
+    <string name="shipping_boxes">Shipping Boxes</string>
+    <string name="packing_tape">Packing Tape</string>
+    <string name="labels">Labels</string>
+
+    <string name="delete">Delete</string>
+
+    <string name="add_new_item">Add New Item</string>
+    <string name="item_name">Item Name</string>
+    <string name="starting_quantity">Starting Quantity</string>
+    <string name="add_item">Add Item</string>
+
+    <!-- Notification Screen -->
+    <string name="inventory_notifications">Inventory Notifications</string>
+    <string name="notification_subtitle">Stay updated when inventory needs attention</string>
+
+    <string name="sms_alerts">SMS Alerts</string>
+    <string name="sms_explanation">Allow Inventory Manager to send you a text message when an item reaches zero in your inventory.</string>
+
+    <string name="notification_status">Notification Status</string>
+    <string name="permission_not_selected">SMS permission has not been selected.</string>
+
+    <string name="allow_sms_notifications">Allow SMS Notifications</string>
+    <string name="no_thanks">No Thanks</string>
+
+    <string name="permission_note">If you decline, you can still use Inventory Manager normally. You just will not receive text notifications.</string>
+
+    <string name="sms_enabled">SMS alerts are enabled.</string>
+    <string name="sms_denied">SMS permission was not granted. Inventory Manager will continue without SMS alerts.</string>
+    <string name="sms_disabled">SMS alerts are turned off.</string>
+
+    <string name="notification_settings">Notification Settings</string>
+
+    <string name="phone_number">Phone Number</string>
+    <string name="save_phone_number">Save Phone Number</string>
+    <string name="phone_number_saved">Phone number saved.</string>
+    <string name="enter_phone_number">Please enter a phone number.</string>
+
+</resources>
