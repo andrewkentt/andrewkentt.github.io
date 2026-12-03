@@ -16,6 +16,14 @@ The project will include enhancements in three areas:
 - Algorithms and Data Structures
 - Databases
 
+## Code Review
+
+As part of my CS 499 capstone, I completed a code review of my original inventory management application developed in CS 360.
+
+In the video, I examine the application's existing functionality, identify areas for improvement, and explain my plans for three enhancements: software design and engineering, algorithms and data structures, and databases.
+
+[Watch My CS 499 Code Review](https://youtu.be/FU9UQ5lV0x8)
+
 ## Project Progress
 
 This portfolio is currently a work in progress. As I complete each enhancement, I'll be adding my original code, updated projects, and explanations of the changes I've made.
