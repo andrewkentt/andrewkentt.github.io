@@ -42,6 +42,9 @@ using RecyclerView, and added automated tests.
 
 [View Enhancement One Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Enhancement-1)
 
+
+[Read Enhancement One Narrative](https://andrewkentt.github.io/Narratives/Enhancement-1-Software-Design-and-Engineering.html)
+
 ### Enhancement Two: Algorithms and Data Structures
 
 I implemented a priority queue that identifies which
