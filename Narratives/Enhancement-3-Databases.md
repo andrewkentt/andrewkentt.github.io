@@ -1,0 +1,20 @@
+
+---
+layout: default
+title: "Enhancement Three: Databases"
+---
+
+# Enhancement Three: Databases
+
+[Back to ePortfolio](/)
+
+For my third CS 499 enhancement, I continued improving the inventory management application I originally developed in CS 360: Mobile Architecture and Programming. The application was built in Java using Android Studio and uses SQLite to store user accounts and inventory information. I selected this application for my ePortfolio because it connects directly to my experience working in inventory management. Although the application already allowed users to manage inventory quantities and receive low-stock notifications, there were several opportunities to improve how information was stored, updated, and protected. This enhancement focused on making the database more useful and reliable while building on the software engineering and algorithms improvements I completed earlier in the capstone.
+
+One of the biggest improvements was adding customizable target quantities for individual inventory items. Previously, the restocking system used the same threshold of 10 for every product. I added a target quantity column to the SQLite inventory table and updated the application so users can set and save their own stock goals. The restocking algorithm now uses these individual targets to determine which items need attention and how many additional units should be ordered. I also updated the database upgrade process to preserve existing records instead of deleting and recreating the tables. This was important because users should not lose their inventory information whenever the application receives an update.
+
+I also added inventory transaction history by creating a separate SQLite table that records quantity changes. Each entry includes the item's name, previous quantity, new quantity, and the date and time of the change. Users can view these records through a new button on the inventory screen. To keep the information accurate, I used database transactions so that updating an item's quantity and recording its history are treated as one operation. If either operation fails, the changes are rolled back. This helped me better understand the importance of maintaining consistency between related database operations, especially when an application depends on accurate inventory records.
+
+Another important part of this enhancement was improving password security. The original application stored passwords as plain text, which could expose user information if someone gained access to the database. I added salted password hashing using PBKDF2 with SHA-256 and updated account creation and login to work with the new method. I also included a way for existing accounts to transition to hashed passwords after a successful login. One challenge was making sure these changes did not prevent existing users from accessing their accounts. I moved password operations off the main application thread to avoid freezing the interface and tested both existing and newly created accounts. I also used Android Studio's Database Inspector to confirm that the saved passwords were using the expected hashed format.
+
+This enhancement primarily supports course outcomes four and five from my Module One plan. For outcome four, I demonstrated my ability to improve an existing application through SQLite database changes, transaction handling, and integration with other components of the inventory system. For outcome five, I addressed security concerns by improving password storage and adding validation to help prevent invalid information from being saved. I completed 26 automated tests across the application and also tested the database features in the Android emulator to confirm they worked as expected. Working through this enhancement helped me better understand how database design, application functionality, and security depend on one another. Including this artifact in my ePortfolio demonstrates how I can improve an existing system while applying skills that relate directly to my professional experience.
+
