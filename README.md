@@ -1,15 +1,13 @@
 # Computer Science ePortfolio
 
-## About Me
+This repository contains my CS 499 capstone project for Southern New Hampshire University, where I am completing my bachelor's degree in Computer Science with a focus on software engineering.
 
-I'm a Computer Science student at Southern New Hampshire University, focusing on software engineering. My interests include application development, database management, and building software that solves real-world problems.
+For my capstone, I enhanced an inventory management application I originally developed in CS 360 using Java, Android Studio, and SQLite. I completed three enhancements focusing on software design and engineering, algorithms and data structures, and databases.
 
-## CS 499 Capstone Project
+The repository includes the original application, all three enhanced versions, and their accompanying narratives.
 
-**Inventory Management System**
+## View My ePortfolio
 
-For my capstone project, I am enhancing an Android inventory management application originally developed in CS 360. The enhancements will focus on software engineering, algorithms and data structures, and databases.
+My completed ePortfolio includes a professional self-assessment, code review video, and explanations of each enhancement.
 
-## Project Status
-
-This portfolio is currently under development as part of my CS 499 capstone course.
+[Visit My CS 499 ePortfolio](https://andrewkentt.github.io/)
