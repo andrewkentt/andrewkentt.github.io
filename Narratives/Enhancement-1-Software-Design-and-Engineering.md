@@ -1,0 +1,18 @@
+---
+layout: default
+title: "Enhancement One: Software Design and Engineering"
+---
+
+# Enhancement One: Software Design and Engineering
+
+[Back to ePortfolio](/)
+
+For my first CS 499 enhancement, I used the inventory management application I originally developed in CS 360: Mobile Architecture and Programming. I built the application in Java using Android Studio, and it uses SQLite to store users accounts and inventory information. The original version allowed users to create an account, log in, add and delete inventory items, update quantities, and enable text notifications when an item reaches zero. I chose this project for my ePortfolio because it connects directly to my experience working in inventory management. It also gives me a chance to show how I can take an application I already built and improve its design.
+
+One of the biggest issues with the original version was that InventoryActivity handled too many different responsibilities. It managed the inventory display, checked input, updated quantities, communicated with the database, and handled notifications. For this enhancement, I separated a lot of the work into new classes. InventoryItem represents each item, InventoryRepository handles the database operations, and InventoryService handles the rules for adding, updating, and deleting inventory. I also added an InventoryDataSource interface so the service can be tested without depending on the Android database. This makes the code easier to follow and gives each class a clearer purpose.
+
+I also replaced the original GridLayout with a RecyclerView and created an InventoryAdapter and a separate layout for each inventory item. The original screen used fixed column widths and created its rows directly in Java. The new layout gives the inventory more flexibility and keeps the buttons and item information organized. I added a confirmation before deleting items, improved the messages shown when an operation fails, and included a message for an empty inventory. After testing the updated screen, I also made the plus and minus buttons larger so they would be easier to use. These changes improve the interface without changing the main purpose of the application.
+
+The biggest challenge was reorganizing the code while making sure the original features still worked. I worked from a separate copy of the project and tested it after each major change, instead of replacing everything at once. That helped me confirm that each part still worked before moving on to the next. I also learned how much easier the inventory rules are to test when they aren’t tied directly to the activity. Using a fake data source, I wrote seven JUnit tests covering valid and invalid items, quantity changes, overflow protection, and unsuccessful updates or deletions. All seven tests passed. Seeing those tests work helped confirm that separating the code was useful for more than just making the project look organized.
+
+This enhancement supports course outcomes three and four, which were the outcomes I selected in Module One. For outcome three, I reviewed the original design and made changes based on the problems I found, including choosing a RecyclerView instead of continuing with the GridLayout. For outcome four, I used Java, Android Studio, and automated testing to improve an existing application and make it easier to maintain. The main features are working in the updated version, although I still plan to verify the empty inventory message and SMS behavior before the final portfolio submission. This project has helped me understand that improving existing software involves more than just adding features. How the code is organized and tested matters just as much as what the user sees.
