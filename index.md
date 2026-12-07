@@ -16,16 +16,47 @@ My CS 499 ePortfolio brings these skills together through an inventory managemen
 
 As I prepare to graduate, my goal is to begin working in software development and continue gaining experience in the field. I’m particularly interested in opportunities where I can combine my computer science education with my background in inventory management and business operations, although I’m open to other areas of software development as well. Completing this program has given me a stronger technical foundation and a better understanding of how to approach problems, communicate solutions, and continue learning as technology changes. The projects in this ePortfolio show how much I’ve learned throughout the program and how I’ve been able to apply those skills to an application that connects to my professional experience.
 
-
 ## CS 499 Capstone Project
 
-For my capstone project, I'm revisiting an inventory management application I originally built in CS 360. My goal is to take what I've already developed and improve it using the skills I've gained throughout my degree.
+For my CS 499 capstone, I enhanced an inventory management
+application I originally developed in CS 360 using Java,
+Android Studio, and SQLite.
 
-The project will include enhancements in three areas:
+I completed three enhancements that demonstrate my skills
+in software design and engineering, algorithms and data
+structures, and databases.
 
-- Software Engineering and Design
-- Algorithms and Data Structures
-- Databases
+### Original Application
+
+The original application allows users to create accounts,
+manage inventory items, update quantities, and configure
+low-stock notifications.
+
+[View Original Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Original)
+
+### Enhancement One: Software Design and Engineering
+
+I reorganized the application's code into separate classes
+for inventory data and business logic, improved the interface
+using RecyclerView, and added automated tests.
+
+[View Enhancement One Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Enhancement-1)
+
+### Enhancement Two: Algorithms and Data Structures
+
+I implemented a priority queue that identifies which
+inventory items need restocking and organizes them
+based on their shortages.
+
+[View Enhancement Two Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Enhancement-2)
+
+### Enhancement Three: Databases
+
+I expanded the SQLite database to support individual
+target quantities, inventory transaction history, and
+improved password security.
+
+[View Enhancement Three Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Enhancement-3)
 
 ## Code Review
 
@@ -35,6 +66,3 @@ In the video, I examine the application's existing functionality, identify areas
 
 [Watch My CS 499 Code Review](https://youtu.be/FU9UQ5lV0x8)
 
-## Project Progress
-
-This portfolio is currently a work in progress. As I complete each enhancement, I'll be adding my original code, updated projects, and explanations of the changes I've made.
