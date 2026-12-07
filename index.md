@@ -53,6 +53,8 @@ based on their shortages.
 
 [View Enhancement Two Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Enhancement-2)
 
+[Read Enhancement Two Narrative](https://andrewkentt.github.io/Narratives/Enhancement-2-Algorithms-and-Data-Structures.html)
+
 ### Enhancement Three: Databases
 
 I expanded the SQLite database to support individual
@@ -60,6 +62,8 @@ target quantities, inventory transaction history, and
 improved password security.
 
 [View Enhancement Three Source Code](https://github.com/andrewkentt/andrewkentt.github.io/tree/main/Enhancement-3)
+
+[Read Enhancement Three Narrative](https://andrewkentt.github.io/Narratives/Enhancement-3-Databases.html)
 
 ## Code Review
 
